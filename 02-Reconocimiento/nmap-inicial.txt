@@ -1,0 +1,16 @@
+Resumen de la salida observada en la terminal de práctica.
+Fecha de la sesión mostrada: 2026-11-28.
+Objetivo correcto: 10.64.176.37.
+Comando: nmap --top-ports 100 -sV -sC -oN nmap-top100.txt 10.64.176.37
+
+Host up, latencia aproximada: 0.15 s.
+21/tcp open ftp vsftpd 3.0.3
+  ftp-anon: Anonymous FTP login allowed
+  dad_tasks: 396 bytes
+22/tcp open ssh OpenSSH 7.6p1 Ubuntu 4ubuntu0.3
+80/tcp open http Apache httpd 2.4.29 (Ubuntu)
+  http-title: Nicholas Cage Stories
+
+97 puertos TCP del conjunto top-100 cerrados.
+
+Nota de precisión: 10.63.176.37 fue una dirección equivocada y Nmap informó que el host parecía apagado. El objetivo asignado y confirmado era 10.64.176.37.

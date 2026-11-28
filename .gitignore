@@ -1,0 +1,3 @@
+# Mantener fuera de GitHub las evidencias con datos sensibles
+05-Evidencias/privado/*
+!05-Evidencias/privado/.gitkeep
