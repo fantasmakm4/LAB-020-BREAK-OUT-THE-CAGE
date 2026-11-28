@@ -1,4 +1,4 @@
-![Portada técnica FANTASMA — LAB-020 Break Out The Cage](04-Imagenes/LAB-020-BREAK-OUT-THE-CAGE.png)
+![Infografía LAB-020 Break Out The Cage: identidad FANTASMA, TryHackMe/eJPT, seis fases desde el reconocimiento hasta root, herramientas, hallazgos y mitigaciones](04-Imagenes/LAB-020-BREAK-OUT-THE-CAGE.png)
 
 # LAB-020 — TryHackMe: Break Out The Cage
 
